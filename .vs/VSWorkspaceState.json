@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\assets",
+    "\\src\\components",
+    "\\src\\components\\Icons\\NewFolder",
+    "\\src\\components\\Jobs",
+    "\\src\\components\\Shared",
+    "\\src\\components\\Users",
+    "\\src\\pages",
+    "\\src\\pages\\Profile"
+  ],
+  "SelectedNode": "\\src\\App.tsx",
+  "PreviewInSolutionExplorer": false
+}
